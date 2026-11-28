@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Share feedback and suggest research examples for Quant Study Lab."
+    />
+    <meta name="author" content="Yichen Zhang" />
+    <title>Contact | Quant Study Lab</title>
+    <link rel="stylesheet" href="quant.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header>
+      <div class="container header-row">
+        <a class="brand" href="index.html"
+          >Quant Study Lab<span>Research starts with better questions.</span></a
+        >
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="data.html">Data</a></li>
+            <li><a href="strategies.html">Strategies</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">About the project</p>
+            <h1>Get in touch.</h1>
+            <p class="intro">
+              Suggest an example, flag a data definition that needs
+              clarification, or share a question about the site.
+            </p>
+          </div>
+          <figure>
+            <img
+              src="assets/research-workflow.svg"
+              width="640"
+              height="410"
+              alt="Research workflow from source records through a testable question."
+            />
+            <figcaption>
+              Feedback is welcome on any step in the research process.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="container section resources" aria-labelledby="feedback">
+        <div>
+          <h2 id="feedback">Feedback form</h2>
+          <p>
+            This demo checks required fields locally. To send feedback, use the
+            email link.
+          </p>
+          <form class="feedback-form" action="#" method="post">
+            <label for="name">Name</label>
+            <input id="name" name="name" autocomplete="name" required />
+            <label for="email">Email address</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+            />
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic" required>
+              <option value="">Choose a topic</option>
+              <option>Data definitions</option>
+              <option>Research examples</option>
+              <option>Website feedback</option>
+            </select>
+            <label for="message">Feedback</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <button class="button" type="submit">Check form</button>
+            <p id="form-status" role="status"></p>
+          </form>
+        </div>
+        <aside>
+          <h2>Email the author</h2>
+          <p>
+            Tell me which page you visited and what you would change or explain
+            in more detail.
+          </p>
+          <a href="mailto:yzha1249@asu.edu">Email Yichen Zhang</a>
+        </aside>
+      </section>
+    </main>
+    <script>
+      document
+        .querySelector(".feedback-form")
+        .addEventListener("submit", function (event) {
+          event.preventDefault();
+          document.querySelector("#form-status").textContent =
+            "All required fields are complete. Use the email link to send your feedback.";
+        });
+    </script>
+    <footer>
+      <div class="container footer-row">
+        <p>&copy; 2026 Yichen Zhang | Quant Study Lab</p>
+        <a href="mailto:yzha1249@asu.edu">Contact Yichen</a>
+      </div>
+    </footer>
+  </body>
+</html>
