@@ -63,3 +63,15 @@ footer a:hover { color: #FFFFFF; }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
 }
+
+/* Update 2: content pages and accessible data table */
+nav a[aria-current="page"] { color: #006D77; text-decoration: underline; }
+.table-scroll { overflow-x: auto; margin-top: 1.5rem; }
+table { width: 100%; border-collapse: collapse; }
+caption { text-align: left; font-weight: bold; margin-bottom: 0.75rem; color: #102A43; }
+th, td { border: 1px solid #BCCBD4; padding: 1rem; text-align: left; vertical-align: top; }
+thead { background: #102A43; color: #FFFFFF; }
+tbody tr:nth-of-type(even) { background: #EEF5F7; }
+.example-number { font-size: 2rem; color: #006D77; font-weight: bold; }
+.formula { margin-top: 1.5rem; padding: 1rem; background: #EEF5F7; overflow-wrap: anywhere; }
+@media (max-width: 760px) { th, td { padding: 0.6rem; } table { min-width: 620px; } }
