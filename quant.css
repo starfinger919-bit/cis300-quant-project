@@ -352,3 +352,18 @@ summary {
   outline: 3px solid #a65d00;
   outline-offset: 3px;
 }
+
+#analytics-preference {
+  background: transparent;
+  color: #85ddd4;
+  border: 0;
+  padding: 0;
+  margin-top: 0.5rem;
+  cursor: pointer;
+  text-decoration: underline;
+  font: inherit;
+}
+#analytics-preference:focus-visible {
+  outline: 2px solid #85ddd4;
+  outline-offset: 4px;
+}
